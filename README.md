@@ -2,9 +2,13 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Solo%20Dev%20Notes&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=building%20small%20things%2C%20in%20public&descAlignY=58" alt="header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:11111b,50:1e1e2e,100:45475a&height=200&section=header&text=Solo%20Dev%20Notes&fontSize=48&fontColor=cdd6f4&animation=fadeIn&fontAlignY=38&desc=building%20small%20things%2C%20in%20public&descAlignY=58" alt="header" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Hello%2C+world!;Learning+by+building;Cloud+%C3%97+Data+%C3%97+Web" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=CBA6F7&center=true&vCenter=true&width=520&lines=Hello%2C+world!;Learning+by+building;Cloud+%C3%97+Data+%C3%97+Web" alt="typing" />
+
+<br />
+
+<img src="assets/profile-editor.svg" alt="about.ts" width="760" />
 
 </div>
 
@@ -34,6 +38,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:45475a,50:1e1e2e,100:11111b&height=100&section=footer" alt="footer" width="100%" />
 
 </div>
